@@ -1,6 +1,7 @@
-# Welcome to the Chat wiki!
+# Bienvenue dans le wiki du projet Chat
 
-[Base de données](https://github.com/LouisLombaert/Chat/wiki/Base-de-donn%C3%A9es)
+## [Description du projet]()
+## [Base de données](https://github.com/LouisLombaert/Chat/wiki/Base-de-donn%C3%A9es)
 
 
 

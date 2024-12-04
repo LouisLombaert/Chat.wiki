@@ -1,6 +1,6 @@
-# Schéma de la base de donnée 
+
 <details>
-<summary>Afficher</summary>
+<summary>## Schéma de la base de donnée </summary>
 <br>
 
 ![](https://i.goopics.net/6lk5iv.png)

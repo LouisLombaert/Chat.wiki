@@ -1,8 +1,6 @@
 Welcome to the Chat wiki!
 
-APIs
-
-Base de données
+![Base de données](https://github.com/LouisLombaert/Chat/wiki/Base-de-donn%C3%A9es)
 
 [maquettes]
 

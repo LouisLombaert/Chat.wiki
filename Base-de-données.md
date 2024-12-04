@@ -1,6 +1,6 @@
-
+## Schéma de la base de donnée
 <details>
-<summary>## Schéma de la base de donnée </summary>
+<summary>Afficher</summary>
 <br>
 
 ![](https://i.goopics.net/6lk5iv.png)
@@ -10,5 +10,10 @@ Les clés primaires de chaque table ainsi que la colonne created_at sont génér
 </details>
 
 
-# Schéma avec la table Like
+## Schéma avec la table Like
+<details>
+<summary>Afficher</summary>
+<br>
+
 ![](https://i.goopics.net/kh84uu.png)
+</details>
